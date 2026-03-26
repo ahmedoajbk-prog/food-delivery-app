@@ -24,8 +24,8 @@ class FoodCard extends StatelessWidget {
               fit: BoxFit.cover,
               errorBuilder: (_, __, ___) => Container(
                 height: 140,
-                color: Colors.orange.shade100,
-                child: const Icon(Icons.fastfood, size: 60, color: Colors.orange),
+                color: Colors.blue.shade100,
+                child: const Icon(Icons.fastfood, size: 60, color: Colors.blue),
               ),
             ),
           ),
@@ -48,7 +48,7 @@ class FoodCard extends StatelessWidget {
                   children: [
                     Text('${food.price.toStringAsFixed(0)} ر.س',
                         style: const TextStyle(
-                            color: Colors.orange,
+                            color: Colors.blue,
                             fontWeight: FontWeight.bold,
                             fontSize: 16)),
                     GestureDetector(
@@ -56,7 +56,7 @@ class FoodCard extends StatelessWidget {
                       child: Container(
                         padding: const EdgeInsets.all(6),
                         decoration: BoxDecoration(
-                          color: Colors.orange,
+                          color: Colors.blue,
                           borderRadius: BorderRadius.circular(8),
                         ),
                         child: const Icon(Icons.add, color: Colors.white, size: 20),

@@ -35,7 +35,7 @@ class _HomeScreenState extends State<HomeScreen> {
       SnackBar(
         content: Text('تمت إضافة ${food.name} إلى السلة'),
         duration: const Duration(seconds: 1),
-        backgroundColor: Colors.orange,
+        backgroundColor: Colors.blue,
       ),
     );
   }
@@ -45,7 +45,7 @@ class _HomeScreenState extends State<HomeScreen> {
     return Scaffold(
       backgroundColor: Colors.grey.shade50,
       appBar: AppBar(
-        backgroundColor: Colors.orange,
+        backgroundColor: Colors.blue,
         title: const Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
@@ -89,7 +89,7 @@ class _HomeScreenState extends State<HomeScreen> {
             child: TextField(
               decoration: InputDecoration(
                 hintText: 'ابحث عن وجبتك...',
-                prefixIcon: const Icon(Icons.search, color: Colors.orange),
+                prefixIcon: const Icon(Icons.search, color: Colors.blue),
                 filled: true,
                 fillColor: Colors.white,
                 border: OutlineInputBorder(
@@ -116,7 +116,7 @@ class _HomeScreenState extends State<HomeScreen> {
                     margin: const EdgeInsets.symmetric(horizontal: 4),
                     padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 8),
                     decoration: BoxDecoration(
-                      color: selected ? Colors.orange : Colors.white,
+                      color: selected ? Colors.blue : Colors.white,
                       borderRadius: BorderRadius.circular(20),
                       boxShadow: [BoxShadow(color: Colors.black12, blurRadius: 4)],
                     ),
