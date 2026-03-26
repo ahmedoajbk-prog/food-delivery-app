@@ -17,10 +17,10 @@ class OrderConfirmationScreen extends StatelessWidget {
                 width: 120,
                 height: 120,
                 decoration: BoxDecoration(
-                  color: Colors.orange.shade50,
+                  color: Colors.blue.shade50,
                   shape: BoxShape.circle,
                 ),
-                child: const Icon(Icons.check_circle, color: Colors.orange, size: 80),
+                child: const Icon(Icons.check_circle, color: Colors.blue, size: 80),
               ),
               const SizedBox(height: 24),
               const Text('تم تأكيد طلبك!',
@@ -34,16 +34,16 @@ class OrderConfirmationScreen extends StatelessWidget {
               Container(
                 padding: const EdgeInsets.all(20),
                 decoration: BoxDecoration(
-                  color: Colors.orange.shade50,
+                  color: Colors.blue.shade50,
                   borderRadius: BorderRadius.circular(16),
                 ),
                 child: Row(
                   mainAxisAlignment: MainAxisAlignment.spaceAround,
                   children: [
                     _TrackStep(icon: Icons.restaurant, label: 'يُحضَّر', active: true),
-                    const Icon(Icons.arrow_forward, color: Colors.orange),
+                    const Icon(Icons.arrow_forward, color: Colors.blue),
                     _TrackStep(icon: Icons.delivery_dining, label: 'في الطريق', active: false),
-                    const Icon(Icons.arrow_forward, color: Colors.orange),
+                    const Icon(Icons.arrow_forward, color: Colors.blue),
                     _TrackStep(icon: Icons.home, label: 'وصل', active: false),
                   ],
                 ),
@@ -55,7 +55,7 @@ class OrderConfirmationScreen extends StatelessWidget {
                   onPressed: () =>
                       Navigator.popUntil(context, (route) => route.isFirst),
                   style: ElevatedButton.styleFrom(
-                    backgroundColor: Colors.orange,
+                    backgroundColor: Colors.blue,
                     padding: const EdgeInsets.symmetric(vertical: 16),
                     shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
                   ),
@@ -82,11 +82,11 @@ class _TrackStep extends StatelessWidget {
   Widget build(BuildContext context) {
     return Column(
       children: [
-        Icon(icon, color: active ? Colors.orange : Colors.grey, size: 32),
+        Icon(icon, color: active ? Colors.blue : Colors.grey, size: 32),
         const SizedBox(height: 4),
         Text(label,
             style: TextStyle(
-                color: active ? Colors.orange : Colors.grey,
+                color: active ? Colors.blue : Colors.grey,
                 fontSize: 12,
                 fontWeight: active ? FontWeight.bold : FontWeight.normal)),
       ],

@@ -28,7 +28,7 @@ class _CartScreenState extends State<CartScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        backgroundColor: Colors.orange,
+        backgroundColor: Colors.blue,
         title: const Text('سلة الطلبات', style: TextStyle(color: Colors.white)),
         iconTheme: const IconThemeData(color: Colors.white),
       ),
@@ -69,8 +69,8 @@ class _CartScreenState extends State<CartScreen> {
                                   errorBuilder: (_, __, ___) => Container(
                                     width: 70,
                                     height: 70,
-                                    color: Colors.orange.shade100,
-                                    child: const Icon(Icons.fastfood, color: Colors.orange),
+                                    color: Colors.blue.shade100,
+                                    child: const Icon(Icons.fastfood, color: Colors.blue),
                                   ),
                                 ),
                               ),
@@ -84,7 +84,7 @@ class _CartScreenState extends State<CartScreen> {
                                     const SizedBox(height: 4),
                                     Text(
                                         '${item.foodItem.price.toStringAsFixed(0)} ر.س',
-                                        style: const TextStyle(color: Colors.orange)),
+                                        style: const TextStyle(color: Colors.blue)),
                                   ],
                                 ),
                               ),
@@ -93,14 +93,14 @@ class _CartScreenState extends State<CartScreen> {
                                   IconButton(
                                     onPressed: () => updateQuantity(item, -1),
                                     icon: const Icon(Icons.remove_circle_outline,
-                                        color: Colors.orange),
+                                        color: Colors.blue),
                                   ),
                                   Text('${item.quantity}',
                                       style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 16)),
                                   IconButton(
                                     onPressed: () => updateQuantity(item, 1),
                                     icon: const Icon(Icons.add_circle_outline,
-                                        color: Colors.orange),
+                                        color: Colors.blue),
                                   ),
                                 ],
                               ),
@@ -124,7 +124,7 @@ class _CartScreenState extends State<CartScreen> {
                         children: [
                           const Text('الإجمالي:', style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold)),
                           Text('${total.toStringAsFixed(0)} ر.س',
-                              style: const TextStyle(fontSize: 20, fontWeight: FontWeight.bold, color: Colors.orange)),
+                              style: const TextStyle(fontSize: 20, fontWeight: FontWeight.bold, color: Colors.blue)),
                         ],
                       ),
                       const SizedBox(height: 16),
@@ -136,7 +136,7 @@ class _CartScreenState extends State<CartScreen> {
                             MaterialPageRoute(builder: (_) => const OrderConfirmationScreen()),
                           ),
                           style: ElevatedButton.styleFrom(
-                            backgroundColor: Colors.orange,
+                            backgroundColor: Colors.blue,
                             padding: const EdgeInsets.symmetric(vertical: 16),
                             shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
                           ),
